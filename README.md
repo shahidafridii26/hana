@@ -11,8 +11,6 @@ Work in progress. The persona prompt has been revised several times. The test ha
 - `Modelfile`: the persona prompt (SYSTEM block) and sampling parameters (temperature 0.4, top_p 0.9).
 - `hana_core.py`: memory, keyword-based history retrieval, and model calls.
 - `hana_app.py`: terminal chat front end.
-- `hana_gui.py`: tkinter chat window.
-- `server.py` and `index.html`: Flask web UI.
 - `search.py`: web search through `ddgs`, used when Hana asks for it.
 - `dataset.jsonl`: example chat data. Not used by the current code or Modelfile.
 - `Requirements.txt`: Python dependencies.
