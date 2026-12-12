@@ -1,6 +1,6 @@
 # Hana
 
-Hana is a persona chatbot: a tsundere character defined in an Ollama Modelfile and run on a local model. She is text-only and talks to one user.
+Hana is a persona chatbot: a blunt character defined in an Ollama Modelfile and run on a local model. She is text-only and talks to one user.
 
 ## Status
 
