@@ -1,0 +1,8 @@
+memory.json
+*.gguf
+*.pdf
+__pycache__/
+venv/
+.venv/
+desktop.ini
+install.cmd
